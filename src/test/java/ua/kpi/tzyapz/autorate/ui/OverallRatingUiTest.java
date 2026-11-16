@@ -28,6 +28,8 @@ class OverallRatingUiTest extends UiTestBase {
     private static final By NEXT = By.xpath("//my-pager//a[normalize-space()='»']");
     private static final By DIABLO_MAKE_LINK =
             By.xpath("//table[contains(@class,'cars')]//tr[td/a[normalize-space()='Diablo']]/td[2]/a");
+    private static final By DIABLO_MODEL_LINK =
+            By.xpath("//table[contains(@class,'cars')]//tr[td/a[normalize-space()='Diablo']]/td[3]/a");
 
     @BeforeEach
     void openOverall() {
@@ -40,12 +42,16 @@ class OverallRatingUiTest extends UiTestBase {
     }
 
     @Test
-    @DisplayName("TC-015: заголовки Make, Model, Rank, Votes, Engine, Comments; марка — посилання на сторінку марки")
+    @DisplayName("TC-015: заголовки Make, Model, Rank, Votes, Engine, Comments; Make і Model — посилання; марка відкриває сторінку марки")
     void tableHasHeadersAndMakeLinkOpensMake() {
         List<String> headers = driver.findElements(HEADERS).stream().map(WebElement::getText).toList();
-        assertAll("заголовки таблиці",
+        String makeHref = driver.findElement(DIABLO_MAKE_LINK).getAttribute("href");
+        String modelHref = driver.findElement(DIABLO_MODEL_LINK).getAttribute("href");
+        assertAll("заголовки і посилання таблиці",
                 () -> assertTrue(headers.containsAll(
                         List.of("Make", "Model", "Rank", "Votes", "Engine", "Comments")), "Заголовки: " + headers),
+                () -> assertTrue(makeHref.contains("/make/"), "Посилання Make: " + makeHref),
+                () -> assertTrue(modelHref.contains("/model/"), "Посилання Model: " + modelHref),
                 () -> assertTrue(isShown(By.linkText("View more"))));
 
         wait.until(ExpectedConditions.elementToBeClickable(DIABLO_MAKE_LINK)).click();

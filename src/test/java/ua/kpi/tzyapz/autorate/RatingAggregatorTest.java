@@ -113,8 +113,10 @@ class RatingAggregatorTest {
     @DisplayName("BL-20: за спаданням рейтингу, рівні — за повною назвою без урахування регістру")
     void topNOrdersByRatingThenFullName() {
         CarModel ferrari = model("Ferrari", "F40", 4.8, 10);
-        CarModel bmw = model("bmw", "X5", 4.5, 10);
-        CarModel audi = model("Audi", "A4", 4.5, 10);
+        // «BMW» з великої й «audi» з малої: з урахуванням регістру «BMW» стояла б першою (B < a),
+        // без урахування — першою має бути «audi» (a < b)
+        CarModel bmw = model("BMW", "X5", 4.5, 10);
+        CarModel audi = model("audi", "A4", 4.5, 10);
         List<CarModel> top = aggregator.topN(List.of(bmw, ferrari, audi), 3);
         assertIterableEquals(List.of(ferrari, audi, bmw), top);
     }

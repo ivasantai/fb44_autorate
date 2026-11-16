@@ -88,8 +88,9 @@ class ModelSearchTest {
     @Test
     @DisplayName("BL-70: однаковий рейтинг — за повною назвою без урахування регістру")
     void equalRatingsOrderedByFullName() {
-        CarModel bmw = new CarModel("bmw", "X5", 4.5, 5);
-        CarModel audi = new CarModel("Audi", "A4", 4.5, 5);
+        // з урахуванням регістру «BMW X5» стояла б перед «audi A4» (B < a); без урахування — навпаки
+        CarModel bmw = new CarModel("BMW", "X5", 4.5, 5);
+        CarModel audi = new CarModel("audi", "A4", 4.5, 5);
         assertIterableEquals(List.of(audi, bmw), search.sortByRating(List.of(bmw, audi)));
     }
 

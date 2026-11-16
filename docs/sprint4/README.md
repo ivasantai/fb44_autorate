@@ -41,20 +41,20 @@
 | Набір | Команда | Результат |
 | --- | --- | --- |
 | Юніт-тести | `mvn clean test` | 75 запусків: 64 passed, 11 failed (7 тест-методів = 7 дефектів), 0 errors, 0 skipped |
-| UI-тести | `mvn test -DexcludedGroups=none -Dtest='*UiTest'` | 8 passed, 0 failed; стабільно у трьох прогонах |
+| UI-тести | `mvn test -DexcludedGroups=none -Dtest='*UiTest'` | 8 passed, 0 failed; стабільно у трьох прогонах 11.11.2026 і повторно 16.11.2026 |
 | Selenium IDE | `selenium-side-runner selenium-ide/autorate.side` | 2 passed, 0 failed |
 
 ## Дефекти модуля v1
 
-| Bug ID | Вимога | Суть | Severity |
-| --- | --- | --- | --- |
-| BUG-011 | BL-10 | Округлення вниз замість HALF_UP (4,25 → 4,2) | Major |
-| BUG-012 | BL-20 | Top-N відкидає модель рівно з 3 голосами | Major |
-| BUG-013 | BL-30 | «Повторний голос» за іншу модель (перевіряється лише userId) | Critical |
-| BUG-014 | BL-40 | Оцінка 5 відхиляється | Major |
-| BUG-015 | BL-50 | Порожній коментар приймається (вимога SRS 1.1, RD-10) | Minor |
-| BUG-016 | BL-60 | Порожній / null-запит повертає весь каталог | Normal |
-| BUG-017 | BL-70 | Сортування за зростанням замість спадання | Major |
+| Bug ID | Вимога | Тест, що фіксує дефект | Суть | Severity |
+| --- | --- | --- | --- | --- |
+| BUG-011 | BL-10 | `RatingAggregatorTest.averageRoundsHalfUp` | Округлення вниз замість HALF_UP (4,25 → 4,2) | Major |
+| BUG-012 | BL-20 | `RatingAggregatorTest.topNRequiresAtLeastThreeVotes [2]` | Top-N відкидає модель рівно з 3 голосами | Major |
+| BUG-013 | BL-30 | `VoteValidatorTest.sameUserOtherModelIsNotRepeat` | «Повторний голос» за іншу модель (перевіряється лише userId) | Critical |
+| BUG-014 | BL-40 | `VoteValidatorTest.ratingMustBeFromOneToFive [5]` | Оцінка 5 відхиляється | Major |
+| BUG-015 | BL-50 | `VoteValidatorTest.emptyCommentIsRejected [1–3]` | Порожній коментар приймається (вимога SRS 1.1, RD-10) | Minor |
+| BUG-016 | BL-60 | `ModelSearchTest.blankQueryGivesEmptyResult [1–3]` | Порожній / null-запит повертає весь каталог | Normal |
+| BUG-017 | BL-70 | `ModelSearchTest.sortByRatingDescending` | Сортування за зростанням замість спадання | Major |
 
 Severity: Critical 1, Major 4, Normal 1, Minor 1; усі P3.
 
