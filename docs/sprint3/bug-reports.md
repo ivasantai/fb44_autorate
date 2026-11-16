@@ -432,7 +432,7 @@ F-110 (SRS 1.1) визначає вік як ціле число від 0 до 1
 
 ### Передумови
 
-Chrome, JavaScript увімкнено; власний тестовий обліковий запис autorate_fb44_s3 (First Name Test, Last Name User) існує; у профілі Age = 30, інші поля мають допустимі значення.
+Chrome, JavaScript увімкнено; власний тестовий обліковий запис (у прогоні 28.10.2026 — autorate_fb44_s3, First Name Test, Last Name User) існує; у профілі Age = 30, інші поля мають допустимі значення. Якщо запису немає (demo скинуто), зареєструвати новий за кроками TC-024: Register → Login autorate_fb44_r<ДДММРР>, First Name Test, Last Name User, пароль за правилами F-30 (8–64 символи, латинська літера й цифра).
 
 ### Steps to reproduce
 
@@ -479,7 +479,7 @@ BL-50 (SRS 1.1) обмежує коментар до голосу 200 симво
 
 ### Передумови
 
-Chrome, JavaScript увімкнено; власний тестовий обліковий запис autorate_fb44_s3_long (First Name Test, Last Name User) існує і ще не голосував за модель Lamborghini Murciélago.
+Chrome, JavaScript увімкнено; власний тестовий обліковий запис (у прогоні 28.10.2026 — autorate_fb44_s3_long, First Name Test, Last Name User), який ще не голосував за модель Lamborghini Murciélago. Голосувати можна один раз на модель, тож для повторного відтворення: або новий запис, зареєстрований за кроками TC-024, або інша модель Lamborghini, за яку запис не голосував (на кроці 4 — її рядок замість Murciélago).
 
 ### Steps to reproduce
 
