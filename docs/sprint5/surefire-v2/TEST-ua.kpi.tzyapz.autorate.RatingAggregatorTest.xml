@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.08" tests="25" errors="0" skipped="0" failures="1">
+  <testcase name="topNRequiresAtLeastThreeVotes(int, boolean)[1]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.005"/>
+  <testcase name="topNRequiresAtLeastThreeVotes(int, boolean)[2]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.002">
+    <failure message="expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at ua.kpi.tzyapz.autorate.RatingAggregatorTest.topNRequiresAtLeastThreeVotes(RatingAggregatorTest.java:109)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+]]></failure>
+  </testcase>
+  <testcase name="topNRequiresAtLeastThreeVotes(int, boolean)[3]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.03"/>
+  <testcase name="topNNullModelsThrow" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.001"/>
+  <testcase name="topNOrdersByRatingThenFullName" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.0"/>
+  <testcase name="topNIsLimitedByN(int, int)[1]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.001"/>
+  <testcase name="topNIsLimitedByN(int, int)[2]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.002"/>
+  <testcase name="topNIsLimitedByN(int, int)[3]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.001"/>
+  <testcase name="topNIsLimitedByN(int, int)[4]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.001"/>
+  <testcase name="topNIsLimitedByN(int, int)[5]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.0"/>
+  <testcase name="outOfRangeVoteThrows(int, int)[1]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.007"/>
+  <testcase name="outOfRangeVoteThrows(int, int)[2]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.001"/>
+  <testcase name="outOfRangeVoteThrows(int, int)[3]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.001"/>
+  <testcase name="outOfRangeVoteThrows(int, int)[4]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.001"/>
+  <testcase name="averageIsWeightedByReputation" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.0"/>
+  <testcase name="averageRoundsHalfUp" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.002"/>
+  <testcase name="reputationBoundsAreAccepted(int)[1]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.001"/>
+  <testcase name="reputationBoundsAreAccepted(int)[2]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.001"/>
+  <testcase name="nullVotesThrow" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.002"/>
+  <testcase name="singleVoteGivesItsRating(int)[1]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.0"/>
+  <testcase name="singleVoteGivesItsRating(int)[2]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.0"/>
+  <testcase name="singleVoteGivesItsRating(int)[3]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.0"/>
+  <testcase name="singleVoteGivesItsRating(int)[4]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.0"/>
+  <testcase name="singleVoteGivesItsRating(int)[5]" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.0"/>
+  <testcase name="emptyVotesGiveZero" classname="ua.kpi.tzyapz.autorate.RatingAggregatorTest" time="0.0"/>
+</testsuite>

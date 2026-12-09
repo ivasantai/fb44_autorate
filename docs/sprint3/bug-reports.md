@@ -4,16 +4,16 @@
 
 | Bug ID | Кейс | Вимоги | Severity | Priority | Status |
 | --- | --- | --- | --- | --- | --- |
-| BUG-001 | TC-002 | GUI-10 | Normal | P3 | New |
-| BUG-002 | TC-006 | GUI-20; F-30 | Minor | P3 | New |
-| BUG-003 | TC-009 | GUI-20; F-30 | Minor | P3 | New |
-| BUG-004 | TC-010 | GUI-20; F-30 | Minor | P3 | New |
-| BUG-005 | TC-011 | GUI-20; F-30 | Minor | P3 | New |
-| BUG-006 | TC-016 | F-80 | Major | P3 | New |
-| BUG-007 | TC-017 | F-80 | Minor | P3 | New |
-| BUG-008 | TC-018 | F-80 | Normal | P3 | New |
-| BUG-009 | TC-031 | F-110; GUI-45 | Minor | P3 | New |
-| BUG-010 | TC-035 | F-90; BL-50 | Major | P3 | New |
+| BUG-001 | TC-002 | GUI-10 | Normal | P3 | Open |
+| BUG-002 | TC-006 | GUI-20; F-30 | Minor | P3 | Open |
+| BUG-003 | TC-009 | GUI-20; F-30 | Minor | P3 | Open |
+| BUG-004 | TC-010 | GUI-20; F-30 | Minor | P3 | Open |
+| BUG-005 | TC-011 | GUI-20; F-30 | Minor | P3 | Open |
+| BUG-006 | TC-016 | F-80 | Major | P3 | Open |
+| BUG-007 | TC-017 | F-80 | Minor | P3 | Open |
+| BUG-008 | TC-018 | F-80 | Normal | P3 | Open |
+| BUG-009 | TC-031 | F-110; GUI-45 | Minor | P3 | Open |
+| BUG-010 | TC-035 | F-90; BL-50 | Major | P3 | Open |
 
 Reporter — Асташов Іван (Інженер з тестування спринта 3), Reviewer — Кінаш Єгор (Скрам-майстер / рецензент); рецензування — за чек-листом звіту про дефект (7 правил). Для BUG-002–BUG-005 перевірено стан кнопки Register (GUI-20); форму не надсилали, щоб не створювати зайвих облікових записів на публічному demo. Кожне порушене обмеження пароля — окремий звіт.
 
@@ -28,7 +28,7 @@ Reporter — Асташов Іван (Інженер з тестування с�
 | Linked test case / requirement | TC-002; GUI-10 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-002, Асташов Іван, 22.11.2026) |
 | Reviewer | Кінаш Єгор, 28.10.2026 — чек-лист 7/7 |
 
 ### Description
@@ -75,7 +75,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 | Linked test case / requirement | TC-006; GUI-20; F-30 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-006, Асташов Іван, 22.11.2026) |
 | Reviewer | Кінаш Єгор, 28.10.2026 — чек-лист 7/7 |
 
 ### Description
@@ -128,7 +128,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 | Linked test case / requirement | TC-009; GUI-20; F-30 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-009, Асташов Іван, 22.11.2026) |
 | Reviewer | Кінаш Єгор, 28.10.2026 — чек-лист 7/7 |
 
 ### Description
@@ -180,7 +180,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 | Linked test case / requirement | TC-010; GUI-20; F-30 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-010, Асташов Іван, 22.11.2026) |
 | Reviewer | Кінаш Єгор, 28.10.2026 — чек-лист 7/7 |
 
 ### Description
@@ -232,7 +232,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 | Linked test case / requirement | TC-011; GUI-20; F-30 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-011, Асташов Іван, 22.11.2026) |
 | Reviewer | Кінаш Єгор, 28.10.2026 — чек-лист 7/7 |
 
 ### Description
@@ -284,7 +284,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 | Linked test case / requirement | TC-016; F-80 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-016, Асташов Іван, 22.11.2026) |
 | Reviewer | Кінаш Єгор, 28.10.2026 — чек-лист 7/7 |
 
 ### Description
@@ -332,7 +332,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 | Linked test case / requirement | TC-017; F-80 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-017, Асташов Іван, 22.11.2026) |
 | Reviewer | Кінаш Єгор, 28.10.2026 — чек-лист 7/7 |
 
 ### Description
@@ -377,7 +377,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 | Linked test case / requirement | TC-018; F-80 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-018, Асташов Іван, 22.11.2026) |
 | Reviewer | Кінаш Єгор, 28.10.2026 — чек-лист 7/7 |
 
 ### Description
@@ -423,7 +423,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 | Linked test case / requirement | TC-031; F-110, GUI-45 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-031, Рушай Євген, 09.12.2026) |
 | Reviewer | Кінаш Єгор, 07.11.2026 — чек-лист 7/7 |
 
 ### Description
@@ -457,7 +457,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 
 ### Attachments
 
-Немає: знімок екрана під час прогону не зроблено; дефект повністю описано в Steps to reproduce і Actual result.
+Знімок Run 1 не зроблено. Знімок повторної перевірки: [BUG-009-1.png](../sprint5/attachments/BUG-009-1.png) — сторінка Profile: у полі Age 120, повідомлення «Age must be in the range from 0 to 95» (повторна перевірка 09.12.2026).
 
 ## BUG-010. Голос із коментарем 201 символ зараховується, хоча максимум — 200
 
@@ -470,7 +470,7 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 | Linked test case / requirement | TC-035; F-90, BL-50 |
 | Reporter | Асташов Іван |
 | Date | 28.10.2026 |
-| Status | New |
+| Status | Open — підтверджено на v2: дефект відтворюється (повторне виконання TC-035, Рушай Євген, 09.12.2026) |
 | Reviewer | Кінаш Єгор, 07.11.2026 — чек-лист 7/7 |
 
 ### Description
@@ -504,4 +504,4 @@ ENV-01: demo https://buggy.justtestit.org/, стан на 28.10.2026 (номер
 
 ### Attachments
 
-Немає: знімок екрана під час прогону не зроблено; дефект повністю описано в Steps to reproduce і Actual result.
+Знімок Run 1 не зроблено. Знімок повторної перевірки: [BUG-010-1.png](../sprint5/attachments/BUG-010-1.png) — сторінка Countach після голосування з коментарем 201 символ: Votes 860, «Thank you for your vote!», коментар у таблиці (повторна перевірка 09.12.2026).

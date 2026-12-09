@@ -38,8 +38,8 @@ class VoteValidatorStopWordsTest {
     @ParameterizedTest(name = "BL-80: «{0}» → «недопустиме слово»")
     @ValueSource(strings = {
             "spam",
-            "Це SPAM, не голосуйте",
-            "Найкращий Casino у місті",
+            "Це SPAM, не голосуйте",      // BUG-018 (регресія v2): на v2 не відхиляється, на v1 — passed
+            "Найкращий Casino у місті",   // BUG-018 (регресія v2)
             "scam!",
             "реклама казино тут"
     })
