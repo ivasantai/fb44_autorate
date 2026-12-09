@@ -6,9 +6,9 @@
 
   <groupId>ua.kpi.tzyapz</groupId>
   <artifactId>autorate-module</artifactId>
-  <version>1.0.0</version>
+  <version>2.0.0</version>
   <packaging>jar</packaging>
-  <name>АвтоРейт · модуль бізнес-логіки autorate-module (v1)</name>
+  <name>АвтоРейт · модуль бізнес-логіки autorate-module (v2)</name>
 
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
