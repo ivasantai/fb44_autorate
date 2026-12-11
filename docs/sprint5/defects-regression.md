@@ -20,7 +20,7 @@
 | Linked test / requirement | VoteValidatorStopWordsTest.defaultStopWordIsRejected, набори [2] «Це SPAM, не голосуйте» і [3] «Найкращий Casino у місті»; BL-80 |
 | Результат того ж тесту на v1 | **passed** (обидва набори; Surefire v1 — `surefire-v1/ua.kpi.tzyapz.autorate.VoteValidatorStopWordsTest.txt`) |
 | Reporter | Асташов Іван, 22.11.2026 |
-| Reviewer | очікує рецензії: Поломарьова Дарина |
+| Reviewer | Поломарьова Дарина, 11.12.2026 |
 | Status | New |
 
 **Description.** BL-80 вимагає відхиляти коментар зі словом зі стоп-списку **без урахування регістру**. На v1 коментарі «Це SPAM, не голосуйте» і «Найкращий Casino у місті» відхилялись з повідомленням «недопустиме слово»; на v2 validate повертає порожній перелік порушень. Ті самі слова в нижньому регістрі («spam», «scam!», «казино») v2 відхиляє правильно — отже, зламано саме порівняння без урахування регістру. Розробники змінювали `VoteValidator` (виправлення BUG-013, BUG-014) і зачепили метод `containsStopWord`, де дефекту не було. Severity Major: стоп-список обходиться заміною регістру однієї літери — модерація коментарів фактично не працює. Priority P3: інших тестів не блокує.
@@ -48,7 +48,7 @@
 | Severity / Priority | Minor / P3 |
 | Linked test case / requirement | TC-028 (крок 3); GUI-45 |
 | Reporter | Рушай Євген, 09.12.2026 |
-| Reviewer | очікує рецензії: Поломарьова Дарина |
+| Reviewer | Поломарьова Дарина, 11.12.2026 |
 | Status | New |
 
 **Description.** GUI-45: «кнопка Save неактивна, доки жодне поле не змінено». Під час регресії 09.12.2026 після відкриття Profile кнопка Save активна без жодної зміни. У Run 1 (28.10.2026) TC-028 позначено passed; чи змінився demo, чи спостереження Run 1 було неповним — не встановлено, тому дефект оформлено як нове failed, а не як регресію v2. Severity Minor: незручність інтерфейсу, збереження без змін не псує даних. Priority P3: інших кейсів не блокує.
@@ -65,7 +65,7 @@
 
 **Expected result.** Крок 4: Save неактивна, доки жодне поле не змінено (GUI-45).
 
-**Environment.** demo https://buggy.justtestit.org/, стан на 09.12.2026; вбудований браузер (не Google Chrome, версію не зафіксовано); Windows; власний тестовий запис `autorate_fb44_r091226`.
+**Environment.** demo https://buggy.justtestit.org/, стан на 09.12.2026; Google Chrome 159.0.8154.59 (64-bit); Windows; власний тестовий запис `autorate_fb44_r091226`.
 
 **Attachments.** [BUG-019-1.png](attachments/BUG-019-1.png) — сторінка Profile одразу після відкриття: поля без змін, кнопка Save унизу праворуч.
 
@@ -78,7 +78,7 @@
 | Severity / Priority | Normal / P3 |
 | Linked test case / requirement | TC-030 (кроки 5–6); F-110, GUI-45 |
 | Reporter | Рушай Євген, 09.12.2026 |
-| Reviewer | очікує рецензії: Поломарьова Дарина |
+| Reviewer | Поломарьова Дарина, 11.12.2026 |
 | Status | New |
 
 **Description.** F-110 (SRS 1.1): вік — ціле число від 0 до 120, тож 0 — нижня допустима межа. Застосунок приймає 0, показує «The profile has been saved successful», але після оновлення сторінки і повторного відкриття Profile поле Age порожнє: значення втрачено мовчки, з повідомленням про успіх. У Run 1 TC-030 позначено passed (після F5 «Age залишається 0»); причина розбіжності — зміна demo чи неповне спостереження Run 1 — не встановлена. Severity Normal: користувач може ввести вік, але граничне значення 0 губиться без попередження. Priority P3.
@@ -96,7 +96,7 @@
 
 **Expected result.** Крок 5: Age = 0 (F-110: допустимий діапазон 0–120).
 
-**Environment.** demo https://buggy.justtestit.org/, стан на 09.12.2026; вбудований браузер (не Google Chrome, версію не зафіксовано); Windows; власний тестовий запис `autorate_fb44_r091226`.
+**Environment.** demo https://buggy.justtestit.org/, стан на 09.12.2026; Google Chrome 159.0.8154.59 (64-bit); Windows; власний тестовий запис `autorate_fb44_r091226`.
 
 **Attachments.** [BUG-020-1.png](attachments/BUG-020-1.png) — Profile після оновлення сторінки: поле Age порожнє.
 
@@ -109,7 +109,7 @@
 | Severity / Priority | Major / P3 |
 | Linked test case / requirement | TC-034 (кроки 4–5); F-90, BL-50 (SRS 1.1) |
 | Reporter | Рушай Євген, 09.12.2026 |
-| Reviewer | очікує рецензії: Поломарьова Дарина |
+| Reviewer | Поломарьова Дарина, 11.12.2026 |
 | Status | New |
 
 **Description.** F-90: «Голос зараховується лише разом із коментарем: система не приймає голос із порожнім полем Comment»; BL-50 (SRS 1.1): порожній коментар відхиляється з повідомленням «порожній коментар», правило однакове для вебформи і модуля. Фактично поле підписане «Your Comment (optional)», Vote! активна при порожньому полі, голос зараховано (Votes 11218 → 11219), показано «Thank you for your vote!». У Run 1 TC-034 позначено passed без зафіксованого спостереження; повторне виконання показало дефект. Пов'язаний дефект модуля — BUG-015 (те саме правило у VoteValidator, Reopened на v2). Severity Major: порушено ключове правило голосування — у рейтинг потрапляють голоси без обґрунтування. Priority P3.
@@ -126,7 +126,7 @@
 
 **Expected result.** Крок 4: голос не зараховано, Votes = V, біля форми текстове повідомлення про порожній коментар (F-90, BL-50, U-20).
 
-**Environment.** demo https://buggy.justtestit.org/, стан на 09.12.2026; вбудований браузер (не Google Chrome, версію не зафіксовано); Windows; власний тестовий запис `autorate_fb44_r091226_e`.
+**Environment.** demo https://buggy.justtestit.org/, стан на 09.12.2026; Google Chrome 159.0.8154.59 (64-bit); Windows; власний тестовий запис `autorate_fb44_r091226_e`.
 
 **Attachments.** [BUG-021-1.png](attachments/BUG-021-1.png) — сторінка Diablo після натискання Vote! з порожнім коментарем: Votes 11219, «Thank you for your vote!».
 
